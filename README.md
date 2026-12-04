@@ -12,7 +12,7 @@
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
-[![GitHub stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Business-Banking-Treasury?style=social)](https://github.com/ishandutta2007/Awesome-Business-Banking-Treasury/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Business-Banking-Treasury?style=social)](https://github.com/ishandutta2007/Awesome-Business-Banking-Treasury/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Business-Banking-Treasury?style=flat-square)](https://github.com/ishandutta2007/Awesome-Business-Banking-Treasury/network/members)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
@@ -93,35 +93,35 @@ Below is a detailed comparison of commercial digital business banking, corporate
 
 ## 🛠️ Open-Source GitHub Projects
 
-Self-hosted core banking ledgers, ERP cash modules, personal/corporate finance apps, crypto treasury multisigs, and open-banking / payments rails useful for building internal TMS and cash-visibility stacks. Repositories are **sorted by GitHub stars (descending)**. Star badges use `style=social` and link to each repo's stargazers page.
+Self-hosted core banking ledgers, ERP cash modules, personal/corporate finance apps, crypto treasury multisigs, and open-banking / payments rails useful for building internal TMS and cash-visibility stacks. Repositories are **sorted by GitHub_Stars (descending)**. Stars_Badges use `style=social` and link to each repo's stargazers page.
 
 ### ⭐ Top Open-Source Repositories (Ranked by Stars)
 
-| Project | Stars | Focus |
+| Project | GitHub_Stars | Focus |
 |:---|:---|:---|
-| **[Odoo](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | ~56.3k | 🏢 Full ERP with accounting, multi-company cash, bank sync, and payment workflows |
-| **[Maybe Finance](https://github.com/maybe-finance/maybe)** [![GitHub stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers) | ~54.2k | 📊 OS personal & household finance / net-worth tracker (useful treasury prototyping UI) |
-| **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | ~41.8k | 🧾 ERP with chart of accounts, bank reconciliation, multi-currency, and cash flow reports |
-| **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers) | ~30.6k | 💳 Privacy-first envelope budgeting with bank sync—great for team cash envelopes |
-| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | ~25.4k | 🔥 Self-hosted double-entry personal/finance manager with rules, budgets, and reports |
-| **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers) | ~17.6k | 🐅 Financial transactions database / OLTP ledger built for high-throughput money movement |
-| **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | ~10.4k | 📗 Online accounting software—invoices, bills, banking, and multi-company books |
-| **[BTCPay Server](https://github.com/btcpayserver/btcpayserver)** [![GitHub stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=social&color=white)](https://github.com/btcpayserver/btcpayserver/stargazers) | ~7.9k | ₿ Self-hosted Bitcoin payment processor for treasury inflows without intermediaries |
-| **[Dolibarr](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers) | ~7.9k | 📦 ERP/CRM with bank accounts, payments, and accounting modules |
-| **[Beancount](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | ~6.2k | 📒 Plain-text double-entry accounting language for audit-friendly ledgers |
-| **[Ledger CLI](https://github.com/ledger/ledger)** [![GitHub stars](https://img.shields.io/github/stars/ledger/ledger?style=social&color=white)](https://github.com/ledger/ledger/stargazers) | ~6.1k | ⌨️ Command-line double-entry accounting for scripted cash positioning |
-| **[hledger](https://github.com/hledgerorg/hledger)** [![GitHub stars](https://img.shields.io/github/stars/hledgerorg/hledger?style=social&color=white)](https://github.com/hledgerorg/hledger/stargazers) | ~4.8k | 📗 Easy plain-text accounting reports (balances, cashflow, multicurrency) |
-| **[GnuCash](https://github.com/Gnucash/gnucash)** [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | ~4.4k | 🧮 Desktop double-entry accounting with scheduled transactions and reports |
-| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | ~4.3k | 💼 Modern open-source accounting for SMBs (banking, invoices, expenses) |
-| **[Rotki](https://github.com/rotki/rotki)** [![GitHub stars](https://img.shields.io/github/stars/rotki/rotki?style=social&color=white)](https://github.com/rotki/rotki/stargazers) | ~4.1k | 🪙 Privacy-preserving crypto portfolio & tax tracking for digital-asset treasury |
-| **[Apache Fineract](https://github.com/apache/fineract)** [![GitHub stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers) | ~2.7k | 🏦 Core banking platform (accounts, loans, savings) powering many neo-banks |
-| **[Safe Smart Account](https://github.com/safe-fndn/safe-smart-account)** [![GitHub stars](https://img.shields.io/github/stars/safe-fndn/safe-smart-account?style=social&color=white)](https://github.com/safe-fndn/safe-smart-account/stargazers) | ~2.2k | 🔐 Modular multisig smart accounts for on-chain corporate treasury |
-| **[Open Bank Project API](https://github.com/OpenBankProject/OBP-API)** [![GitHub stars](https://img.shields.io/github/stars/OpenBankProject/OBP-API?style=social&color=white)](https://github.com/OpenBankProject/OBP-API/stargazers) | ~1.7k | 🔌 Open banking API platform for account aggregation and PSD2-style access |
-| **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | ~1.5k | 📘 Programmable double-entry ledger for fintech wallets and treasury sub-accounts |
-| **[Blnk](https://github.com/blnkfinance/blnk)** [![GitHub stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers) | ~0.6k | 🧱 Open-source financial ledger for ledgers, balances, and identity-aware money movement |
-| **[Moov ACH](https://github.com/moov-io/ach)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers) | ~0.6k | 🇺🇸 Go library to read/write NACHA ACH files for US payroll & vendor payouts |
-| **[Nordigen Python](https://github.com/nordigen/nordigen-python)** [![GitHub stars](https://img.shields.io/github/stars/nordigen/nordigen-python?style=social&color=white)](https://github.com/nordigen/nordigen-python/stargazers) | ~0.1k | 🇪🇺 GoCardless Bank Account Data (ex-Nordigen) client for open-banking feeds |
-| **[Moov ISO 20022](https://github.com/moov-io/iso20022)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white)](https://github.com/moov-io/iso20022/stargazers) | ~0.1k | 📨 Go models for ISO 20022 messages (`camt`, `pain`, `pacs`) used in modern rails |
+| **[Odoo](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | ~56.3k | 🏢 Full ERP with accounting, multi-company cash, bank sync, and payment workflows |
+| **[Maybe Finance](https://github.com/maybe-finance/maybe)** [![GitHub_Stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers) | ~54.2k | 📊 OS personal & household finance / net-worth tracker (useful treasury prototyping UI) |
+| **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) | ~41.8k | 🧾 ERP with chart of accounts, bank reconciliation, multi-currency, and cash flow reports |
+| **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub_Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers) | ~30.6k | 💳 Privacy-first envelope budgeting with bank sync—great for team cash envelopes |
+| **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) | ~25.4k | 🔥 Self-hosted double-entry personal/finance manager with rules, budgets, and reports |
+| **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub_Stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers) | ~17.6k | 🐅 Financial transactions database / OLTP ledger built for high-throughput money movement |
+| **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) | ~10.4k | 📗 Online accounting software—invoices, bills, banking, and multi-company books |
+| **[BTCPay Server](https://github.com/btcpayserver/btcpayserver)** [![GitHub_Stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=social&color=white)](https://github.com/btcpayserver/btcpayserver/stargazers) | ~7.9k | ₿ Self-hosted Bitcoin payment processor for treasury inflows without intermediaries |
+| **[Dolibarr](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers) | ~7.9k | 📦 ERP/CRM with bank accounts, payments, and accounting modules |
+| **[Beancount](https://github.com/beancount/beancount)** [![GitHub_Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) | ~6.2k | 📒 Plain-text double-entry accounting language for audit-friendly ledgers |
+| **[Ledger CLI](https://github.com/ledger/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/ledger/ledger?style=social&color=white)](https://github.com/ledger/ledger/stargazers) | ~6.1k | ⌨️ Command-line double-entry accounting for scripted cash positioning |
+| **[hledger](https://github.com/hledgerorg/hledger)** [![GitHub_Stars](https://img.shields.io/github/stars/hledgerorg/hledger?style=social&color=white)](https://github.com/hledgerorg/hledger/stargazers) | ~4.8k | 📗 Easy plain-text accounting reports (balances, cashflow, multicurrency) |
+| **[GnuCash](https://github.com/Gnucash/gnucash)** [![GitHub_Stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | ~4.4k | 🧮 Desktop double-entry accounting with scheduled transactions and reports |
+| **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) | ~4.3k | 💼 Modern open-source accounting for SMBs (banking, invoices, expenses) |
+| **[Rotki](https://github.com/rotki/rotki)** [![GitHub_Stars](https://img.shields.io/github/stars/rotki/rotki?style=social&color=white)](https://github.com/rotki/rotki/stargazers) | ~4.1k | 🪙 Privacy-preserving crypto portfolio & tax tracking for digital-asset treasury |
+| **[Apache Fineract](https://github.com/apache/fineract)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers) | ~2.7k | 🏦 Core banking platform (accounts, loans, savings) powering many neo-banks |
+| **[Safe Smart Account](https://github.com/safe-fndn/safe-smart-account)** [![GitHub_Stars](https://img.shields.io/github/stars/safe-fndn/safe-smart-account?style=social&color=white)](https://github.com/safe-fndn/safe-smart-account/stargazers) | ~2.2k | 🔐 Modular multisig smart accounts for on-chain corporate treasury |
+| **[Open Bank Project API](https://github.com/OpenBankProject/OBP-API)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenBankProject/OBP-API?style=social&color=white)](https://github.com/OpenBankProject/OBP-API/stargazers) | ~1.7k | 🔌 Open banking API platform for account aggregation and PSD2-style access |
+| **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) | ~1.5k | 📘 Programmable double-entry ledger for fintech wallets and treasury sub-accounts |
+| **[Blnk](https://github.com/blnkfinance/blnk)** [![GitHub_Stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers) | ~0.6k | 🧱 Open-source financial ledger for ledgers, balances, and identity-aware money movement |
+| **[Moov ACH](https://github.com/moov-io/ach)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers) | ~0.6k | 🇺🇸 Go library to read/write NACHA ACH files for US payroll & vendor payouts |
+| **[Nordigen Python](https://github.com/nordigen/nordigen-python)** [![GitHub_Stars](https://img.shields.io/github/stars/nordigen/nordigen-python?style=social&color=white)](https://github.com/nordigen/nordigen-python/stargazers) | ~0.1k | 🇪🇺 GoCardless Bank Account Data (ex-Nordigen) client for open-banking feeds |
+| **[Moov ISO 20022](https://github.com/moov-io/iso20022)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white)](https://github.com/moov-io/iso20022/stargazers) | ~0.1k | 📨 Go models for ISO 20022 messages (`camt`, `pain`, `pacs`) used in modern rails |
 
 ---
 
@@ -144,7 +144,7 @@ Thank you for exploring this curated list of **business banking**, **corporate t
 Contributions welcome! Open a PR to add a SaaS platform (with **specific** pricing + free-tier limits) or an open-source treasury/banking repo (with a working GitHub URL). Prefer factual, sourced numbers over marketing fluff.
 
 1. Fork the repository
-2. Add your entry in the correct table (keep sort order: company size for SaaS, stars for OSS)
+2. Add your entry in the correct table (keep sort order: company size for SaaS, GitHub_Stars for OSS)
 3. Submit a pull request
 
 ---
@@ -152,3 +152,12 @@ Contributions welcome! Open a PR to add a SaaS platform (with **specific** prici
 ## ⚖️ Disclaimer
 
 This list is for **informational and educational purposes only**. It is **not** financial, investment, tax, or legal advice. Pricing, yields, FDIC sweep limits, valuations, and product features change frequently—always verify on the vendor's official site and with qualified advisors before making banking or treasury decisions. Listings are not endorsements.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Business-Banking-Treasury&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Business-Banking-Treasury_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Business-Banking-Treasury_growth.svg">
+  </picture>
+</a>
